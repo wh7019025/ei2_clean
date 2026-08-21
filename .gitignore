@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+runs/
+checkpoints/*.pth
+data/
+build_dataset/cache
+synthetic_data_pipeline/outputs/
+.idea/
+.vscode/
+.env

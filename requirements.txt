@@ -1,0 +1,9 @@
+numpy
+opencv-python
+Pillow
+pytorch-msssim
+scipy
+tensorboard
+torch
+torchvision
+transformers
